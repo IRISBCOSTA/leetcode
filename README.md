@@ -1,2 +1,2 @@
 # leetcode
-LeetCode solutions.
+LeetCode solutions (loading...).
